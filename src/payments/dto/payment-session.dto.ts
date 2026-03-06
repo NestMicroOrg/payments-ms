@@ -4,6 +4,9 @@ import { ArrayMinSize, IsArray, IsNumber, IsPositive, IsString, ValidateNested }
 
 export class PaymentSessionDto {
 
+    @IsString({ message: 'Order ID must be a string' })
+    orderId: string;
+
     @IsString({ message: 'Currency must be a string' })
     currency: string;
 
